@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_500">#5A4BFF</color> <!-- header/button color -->
+    <color name="purple_700">#3F37D9</color>
+    <color name="bg">#FFFFFF</color>
+    <color name="light_gray">#EFEFEF</color>
+    <color name="input_hint">#9E9E9E</color>
+    <color name="text_primary">#0B1020</color>
+    <color name="link_blue">#4B5BFF</color>
+</resources>

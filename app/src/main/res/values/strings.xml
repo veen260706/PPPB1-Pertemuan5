@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">MyTabLayout</string>
+    <string name="toolbar_title">MyTabLayout</string>
+    <string name="tab_text_1">Register</string>
+    <string name="tab_text_2">Login</string>
+    <string name="welcome">Welcome</string>
+    <string name="register">Register</string>
+    <string name="login">Login</string>
+</resources>
